@@ -1,6 +1,6 @@
 <ol>
   <li>
-    <p><strong>August Chao</strong>, “RDX x Early-Exit: An Empirical Deployment-Risk Study of Depth and Bit-Width Allocation for Early-Exit Intrusion Detection” (Abstract), <em>The 15th International Symposium on Information and Communication Technology (SOICT 2026)</em>, Ho Chi Minh City, Vietnam, Dec. 4-5, 2026.</p>
+    <p><strong>August Chao</strong>, “RDX x Early-Exit: An Empirical Deployment-Risk Study of Depth and Bit-Width Allocation for Early-Exit Intrusion Detection,” <em>The 15th International Symposium on Information and Communication Technology (SOICT 2026)</em>, Ho Chi Minh City, Vietnam, Dec. 4-5, 2026.</p>
   </li>
   <li>
     <p><strong>August Chao</strong>, “Routes Before Contact Ends: A Reproducible Simulation Study of Mobility-Constrained LoRa Mesh Convergence,” <em>The 8th International Conference on Smart Vehicular Technology, Transportation, Communication and Applications (VTCA 2026)</em>, University of Miyazaki, Miyazaki, Japan, Nov. 25-27, 2026.</p>
